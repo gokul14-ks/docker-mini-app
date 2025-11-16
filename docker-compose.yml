@@ -15,7 +15,7 @@ services:
     depends_on:
       - mongo
     environment:
-      - MONGO_URL=mongodb://mongo:27017/dockerlearn
+      - MONGO_URL=mongodb+srv://db_user:NCRjVXEgQ8dXMJ8d@cluster0.ynzrx6a.mongodb.net/?appName=Cluster0
 
   mongo:
     image: mongo:latest
